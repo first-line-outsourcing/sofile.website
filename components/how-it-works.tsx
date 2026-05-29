@@ -68,13 +68,11 @@ export function HowItWorks() {
                   </span>
                 </div>
 
-                <h3 className="text-center text-base font-semibold text-foreground">
-                  {step.title}
-                </h3>
-                <p className="mt-2 text-center text-sm leading-6 text-muted-foreground">
+                <h3 className="sofile-card-title text-center">{step.title}</h3>
+                <p className="sofile-card-body mt-2 text-center">
                   {step.description}
                 </p>
-                <p className="mt-2 text-center text-sm font-medium text-primary/90">
+                <p className="mt-2 text-center text-sm font-medium text-primary/90 md:text-base">
                   {step.payoff}
                 </p>
               </motion.article>
@@ -87,19 +85,29 @@ export function HowItWorks() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.45, delay: 0.15 }}
-          className="mt-8 overflow-hidden"
+          className="mt-8 min-[601px]:overflow-hidden"
         >
+          <Image
+            src="/images/how-it-works-flow_mobile.png"
+            alt="Cloud providers flow into editing workflow"
+            width={888}
+            height={1690}
+            sizes="(max-width: 500px) 100vw, 0px"
+            className="h-auto w-full max-w-full object-contain min-[601px]:hidden"
+            style={{ height: "auto" }}
+            priority={false}
+          />
           <Image
             src="/images/how-it-works-flow.png"
             alt="Cloud providers flow into editing workflow"
             width={976}
             height={588}
-            className="h-auto w-full object-cover"
+            className="hidden h-auto w-full object-cover min-[601px]:block"
             priority={false}
           />
         </motion.div>
 
-        <p className="mt-6 text-xs text-muted-foreground md:text-sm">
+        <p className="sofile-caption mt-6">
           Works with S3, Backblaze, Dropbox — and more
         </p>
       </div>
