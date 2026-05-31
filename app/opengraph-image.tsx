@@ -1,13 +1,23 @@
+import { readFile } from "node:fs/promises"
+import { join } from "node:path"
 import { ImageResponse } from "next/og"
+import { defaultTitle } from "@/lib/site-metadata"
 
-export const alt = "Sofile — Your Cloud Storage. Native in Adobe."
+export const alt = defaultTitle
 export const size = {
   width: 1200,
   height: 630,
 }
 export const contentType = "image/png"
 
-export default function OpenGraphImage() {
+async function loadPublicAsset(relativePath: string, mimeType: string) {
+  const data = await readFile(join(process.cwd(), "public", relativePath))
+  return `data:${mimeType};base64,${data.toString("base64")}`
+}
+
+export default async function OpenGraphImage() {
+  const logoSrc = await loadPublicAsset("images/logo/sofile-logo.svg", "image/svg+xml")
+
   return new ImageResponse(
     (
       <div
@@ -23,25 +33,16 @@ export default function OpenGraphImage() {
           fontFamily: "system-ui, sans-serif",
         }}
       >
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: "16px",
-            fontSize: 28,
-            fontWeight: 700,
-            letterSpacing: "-0.02em",
-          }}
-        >
-          <div
+        <div style={{ display: "flex", alignItems: "center" }}>
+          <img
+            src={logoSrc}
+            alt="Sofile"
+            height={40}
+            width={220}
             style={{
-              width: 48,
-              height: 48,
-              borderRadius: 12,
-              background: "linear-gradient(135deg, #3b82f6, #6366f1)",
+              display: "flex",
             }}
           />
-          Sofile
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: 20, maxWidth: 900 }}>
@@ -67,12 +68,35 @@ export default function OpenGraphImage() {
               maxWidth: 820,
             }}
           >
-            Search, preview, and import media from S3, Backblaze, Dropbox, and more — directly
-            inside Premiere Pro, Audition, and After Effects.
+            Search, preview, and import cloud media in Premiere Pro, Audition, and After
+            Effects — without leaving your creative apps.
           </div>
         </div>
 
-        <div style={{ fontSize: 22, color: "#64748b" }}>www.sofile.io</div>
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: 24,
+          }}
+        >
+          <div style={{ display: "flex", fontSize: 22, color: "#64748b" }}>www.sofile.io</div>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              borderRadius: 12,
+              background: "#2563eb",
+              padding: "14px 28px",
+              fontSize: 24,
+              fontWeight: 600,
+              color: "#ffffff",
+            }}
+          >
+            Install free on Adobe Exchange
+          </div>
+        </div>
       </div>
     ),
     {

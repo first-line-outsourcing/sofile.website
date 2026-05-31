@@ -5,6 +5,10 @@ export const siteUrl =
 
 export const siteName = "Sofile"
 
+export const siteTagline = "Your Cloud Storage. Native in Adobe."
+
+export const defaultTitle = `Sofile - ${siteTagline}`
+
 export const defaultDescription =
   "Search, preview, and edit media from S3, Backblaze, or Dropbox without leaving your creative apps. The intelligent layer between cloud storage and Adobe Creative Cloud."
 
@@ -12,7 +16,7 @@ const ogImage = {
   url: "/opengraph-image",
   width: 1200,
   height: 630,
-  alt: "Sofile - Your Cloud Storage. Native in Adobe.",
+  alt: defaultTitle,
 }
 
 type PageMetadataOptions = {
@@ -75,7 +79,7 @@ export function pageMetadata({
 export const rootMetadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Sofile - Your Cloud Storage. Native in Adobe.",
+    default: defaultTitle,
     template: "%s | Sofile",
   },
   description: defaultDescription,

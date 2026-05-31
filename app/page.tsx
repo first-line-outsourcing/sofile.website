@@ -14,12 +14,11 @@ import { FAQ } from "@/components/faq"
 import { Footer } from "@/components/footer"
 import { StructuredData } from "@/components/structured-data"
 import { buildHomeStructuredData } from "@/lib/structured-data"
-import { pageMetadata } from "@/lib/site-metadata"
+import { pageMetadata, defaultDescription, defaultTitle } from "@/lib/site-metadata"
 
 export const metadata = pageMetadata({
-  title: "Sofile - Your Cloud Storage. Native in Adobe.",
-  description:
-    "Search, preview, and edit media from S3, Backblaze, or Dropbox without leaving your creative apps. The intelligent layer between cloud storage and Adobe Creative Cloud.",
+  title: defaultTitle,
+  description: defaultDescription,
   path: "/",
   absoluteTitle: true,
 })
