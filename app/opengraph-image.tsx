@@ -51,7 +51,7 @@ export default async function OpenGraphImage() {
           />
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column", gap: 28, maxWidth: 920 }}>
+        <div style={{ display: "flex", flexDirection: "column", gap: 20, maxWidth: 900 }}>
           <div
             style={{
               display: "flex",
@@ -76,30 +76,34 @@ export default async function OpenGraphImage() {
             }}
           >
             Search, preview, and import cloud media in Premiere Pro, Audition, and After
-            Effects — without leaving your creative apps.
+            Effects - without leaving your creative apps.
           </div>
+        </div>
 
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: 24,
+          }}
+        >
+          <div style={{ display: "flex", fontSize: 22, color: "#64748b" }}>www.sofile.io</div>
           <div
             style={{
               display: "flex",
               alignItems: "center",
-              alignSelf: "flex-start",
-              gap: 12,
-              borderRadius: 14,
+              borderRadius: 12,
               background: "#2563eb",
-              padding: "18px 32px",
-              fontSize: 28,
-              fontWeight: 700,
+              padding: "14px 28px",
+              fontSize: 24,
+              fontWeight: 600,
               color: "#ffffff",
-              boxShadow: "0 8px 32px rgba(37, 99, 235, 0.45)",
             }}
           >
-            <span>Install Free on Adobe Exchange</span>
-            <span style={{ display: "flex", fontSize: 32 }}>→</span>
+            Install free on Adobe Exchange
           </div>
         </div>
-
-        <div style={{ display: "flex", fontSize: 22, color: "#64748b" }}>www.sofile.io</div>
       </div>
     ),
     {
