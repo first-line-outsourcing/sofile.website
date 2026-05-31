@@ -9,8 +9,8 @@ export default function robots(): MetadataRoute.Robots {
       disallow: [
         "/login",
         "/signup",
-        "/onboarding/",
-        "/checkout/",
+        "/onboarding",
+        "/checkout",
         "/provider-connected",
         "/provider-connection-failed",
         "/password-reset-success",

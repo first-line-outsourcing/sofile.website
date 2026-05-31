@@ -24,6 +24,13 @@ type PageMetadataOptions = {
   noIndex?: boolean
 }
 
+export const noIndexMetadata: Metadata = {
+  robots: {
+    index: false,
+    follow: false,
+  },
+}
+
 export function pageMetadata({
   title,
   description = defaultDescription,
@@ -98,5 +105,10 @@ export const rootMetadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     images: [ogImage.url],
+  },
+  alternates: {
+    types: {
+      "text/plain": "/llms.txt",
+    },
   },
 }

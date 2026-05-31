@@ -6,27 +6,19 @@ import { ArrowRight } from "lucide-react"
 
 const footerLinks = {
   Product: [
-    { label: "Features", href: "#features" },
-    { label: "Pricing", href: "#pricing" },
-    // { label: "Integrations", href: "#" },
-    // { label: "Changelog", href: "#" },
+    { label: "Video", href: "/video" },
+    { label: "Audio", href: "/audio" },
+    { label: "Motion", href: "/motion" },
+    { label: "Features", href: "/#features" },
+    { label: "Pricing", href: "/#pricing" },
   ],
   Resources: [
-    // { label: "Documentation", href: "#" },
-    // { label: "API Reference", href: "#" },
-    { label: "Tutorials", href: "#" },
-    { label: "Blog", href: "#" },
+    { label: "Contact Sales", href: "/contact-sales" },
+    { label: "LLM summary", href: "/llms.txt" },
   ],
-  // Company: [
-  //   { label: "About", href: "#" },
-  //   { label: "Careers", href: "#" },
-  //   { label: "Contact", href: "#" },
-  //   { label: "Press", href: "#" },
-  // ],
   Legal: [
     { label: "Privacy", href: "/privacy" },
     { label: "Terms", href: "/terms" },
-    // { label: "Security", href: "#" },
   ],
 }
 
