@@ -3,7 +3,15 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { ADOBE_EXCHANGE_URL } from "@/lib/plans"
+import { pageMetadata } from "@/lib/site-metadata"
 import { ArrowRight, Check, Download, Upload, Share2, Users, Building2, Tv } from "lucide-react"
+
+export const metadata = pageMetadata({
+  title: "Cloud-to-Timeline Speed for Video Editors",
+  description:
+    "Search, preview, upload, and download footage directly between your cloud storage and Adobe Premiere Pro. No browser tabs, no manual transfers, no Media Offline.",
+  path: "/video",
+})
 
 export default function VideoPage() {
   return (

@@ -3,7 +3,15 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { ADOBE_EXCHANGE_URL } from "@/lib/plans"
+import { pageMetadata } from "@/lib/site-metadata"
 import { ArrowRight, Check, Download, Share2, Users, Mic, Headphones, AudioWaveform } from "lucide-react"
+
+export const metadata = pageMetadata({
+  title: "Your Audio Archive, Finally Visible in Adobe Audition",
+  description:
+    "Preview waveforms, search audio files, and work directly with cloud-based sound libraries inside Adobe Audition with Sofile.",
+  path: "/audio",
+})
 
 export default function AudioPage() {
   return (
