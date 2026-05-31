@@ -10,6 +10,12 @@ export const size = {
 }
 export const contentType = "image/png"
 
+/** Matches `public/images/logo/sofile-logo.svg` viewBox aspect ratio. */
+const LOGO_WIDTH = 105
+const LOGO_HEIGHT = 28
+const LOGO_RENDER_HEIGHT = 48
+const LOGO_RENDER_WIDTH = Math.round((LOGO_WIDTH / LOGO_HEIGHT) * LOGO_RENDER_HEIGHT)
+
 async function loadPublicAsset(relativePath: string, mimeType: string) {
   const data = await readFile(join(process.cwd(), "public", relativePath))
   return `data:${mimeType};base64,${data.toString("base64")}`
@@ -37,15 +43,15 @@ export default async function OpenGraphImage() {
           <img
             src={logoSrc}
             alt="Sofile"
-            height={40}
-            width={220}
+            height={LOGO_RENDER_HEIGHT}
+            width={LOGO_RENDER_WIDTH}
             style={{
               display: "flex",
             }}
           />
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column", gap: 20, maxWidth: 900 }}>
+        <div style={{ display: "flex", flexDirection: "column", gap: 28, maxWidth: 920 }}>
           <div
             style={{
               display: "flex",
@@ -60,6 +66,7 @@ export default async function OpenGraphImage() {
             <span>Your Cloud Storage.</span>
             <span style={{ color: "#60a5fa" }}> Native in Adobe.</span>
           </div>
+
           <div
             style={{
               fontSize: 28,
@@ -71,32 +78,28 @@ export default async function OpenGraphImage() {
             Search, preview, and import cloud media in Premiere Pro, Audition, and After
             Effects — without leaving your creative apps.
           </div>
-        </div>
 
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "space-between",
-            gap: 24,
-          }}
-        >
-          <div style={{ display: "flex", fontSize: 22, color: "#64748b" }}>www.sofile.io</div>
           <div
             style={{
               display: "flex",
               alignItems: "center",
-              borderRadius: 12,
+              alignSelf: "flex-start",
+              gap: 12,
+              borderRadius: 14,
               background: "#2563eb",
-              padding: "14px 28px",
-              fontSize: 24,
-              fontWeight: 600,
+              padding: "18px 32px",
+              fontSize: 28,
+              fontWeight: 700,
               color: "#ffffff",
+              boxShadow: "0 8px 32px rgba(37, 99, 235, 0.45)",
             }}
           >
-            Install free on Adobe Exchange
+            <span>Install Free on Adobe Exchange</span>
+            <span style={{ display: "flex", fontSize: 32 }}>→</span>
           </div>
         </div>
+
+        <div style={{ display: "flex", fontSize: 22, color: "#64748b" }}>www.sofile.io</div>
       </div>
     ),
     {
