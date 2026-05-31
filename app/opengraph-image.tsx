@@ -47,13 +47,16 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", flexDirection: "column", gap: 20, maxWidth: 900 }}>
           <div
             style={{
+              display: "flex",
+              flexDirection: "row",
+              flexWrap: "wrap",
               fontSize: 64,
               fontWeight: 700,
               lineHeight: 1.05,
               letterSpacing: "-0.04em",
             }}
           >
-            Your Cloud Storage.
+            <span>Your Cloud Storage.</span>
             <span style={{ color: "#60a5fa" }}> Native in Adobe.</span>
           </div>
           <div
