@@ -24,34 +24,33 @@ export default function RootLayout({
     <html lang="en">
       <head>
         {/*
-         * GCM defaults must be the very first script in <head> so no Google tag
-         * fires before consent is established. Using a native <script> tag here
-         * guarantees it is included in the initial HTML before any Next.js or
-         * CookieYes code runs.
+         * 1. GCM consent defaults — must be the very first script so no Google
+         *    tag fires before consent state is established.
          */}
         <script dangerouslySetInnerHTML={{ __html: `
           window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('consent', 'default', {
+          window.gtag = function(){window.dataLayer.push(arguments);}
+          window.gtag('consent', 'default', {
             ad_storage: 'denied',
             ad_user_data: 'denied',
             ad_personalization: 'denied',
             analytics_storage: 'denied',
             wait_for_update: 500
           });
-          gtag('set', 'ads_data_redaction', true);
-          gtag('set', 'url_passthrough', true);
+          window.gtag('set', 'ads_data_redaction', true);
+          window.gtag('set', 'url_passthrough', true);
         `}} />
+        {/*
+         * 2. CookieYes — plain <script> tag as recommended by CookieYes docs.
+         *    The Next.js <Script> component queues beforeInteractive scripts via
+         *    self.__next_s in <body>, which breaks the required load order.
+         */}
+        {COOKIEYES_ID && (
+          // eslint-disable-next-line @next/next/no-sync-scripts
+          <script src={`https://cdn-cookieyes.com/client_data/${COOKIEYES_ID}/script.js`} />
+        )}
       </head>
       <body className="font-sans antialiased">
-        {/* CookieYes reads the defaults above and updates consent on user choice */}
-        {COOKIEYES_ID && (
-          <Script
-            id="cookieyes"
-            src={`https://cdn-cookieyes.com/client_data/${COOKIEYES_ID}/script.js`}
-            strategy="beforeInteractive"
-          />
-        )}
 
         {children}
 
