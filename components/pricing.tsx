@@ -23,11 +23,11 @@ function FeatureTierIntro({
   if (!pill && !intro) return null
 
   return (
-    <li className="flex flex-wrap items-center gap-x-2 gap-y-1 border-b border-white/[0.06] px-4 py-4 pt-3">
+    <li className="flex flex-wrap items-center gap-x-2 gap-y-1 border-b border-white/[0.06] px-4 py-4 pt-3 mb-3">
       {pill && (
         <span
           className={cn(
-            "inline-flex shrink-0 rounded-full border px-2.5 py-0.5 text-[10px] font-medium",
+            "inline-flex shrink-0 rounded-full border px-2.5 py-0.5 text-xs font-medium",
             isTeams
               ? "border-chart-2/25 bg-chart-2/10 text-chart-2"
               : "border-primary/25 bg-primary/10 text-primary/80"
@@ -37,7 +37,7 @@ function FeatureTierIntro({
         </span>
       )}
       {intro && (
-        <span className="text-xs font-medium text-muted-foreground">{intro}</span>
+        <span className="text-sm text-muted-foreground">{intro}</span>
       )}
     </li>
   )
@@ -60,11 +60,11 @@ function FeatureItem({
         aria-hidden
       />
       <span className="flex min-w-0 flex-1 flex-wrap items-center gap-2">
-        <span className="text-sm leading-snug text-foreground/90">{feature.name}</span>
+        <span className="text-base leading-snug text-foreground/80">{feature.name}</span>
         {feature.badge && (
           <span
             className={cn(
-              "shrink-0 rounded-full px-2 py-0.5 text-[10px] font-medium leading-none",
+              "shrink-0 rounded-full px-2 py-1 text-xs font-medium leading-none",
               isTeams
                 ? "bg-chart-2/15 text-chart-2"
                 : "bg-primary/15 text-primary/75"
@@ -94,7 +94,7 @@ function FloatingPlanBadge({
       className={cn(
         "whitespace-nowrap rounded-full px-3.5 py-1 text-xs font-medium",
         variant === "popular" &&
-          "bg-gradient-to-b from-primary to-primary/85 text-primary-foreground shadow-[0_0_20px_rgba(59,130,246,0.5)]",
+          "bg-gradient-to-b from-primary to-primary/85 text-primary-foreground shadow-[0_0_20px_rgba(59,130,246,0.30)]",
         variant === "teams" &&
           "border border-chart-2/35 bg-background text-chart-2 ring-background shadow-[0_0_16px_rgba(0,188,162,0.2)]"
       )}
@@ -114,7 +114,7 @@ function PricingCard({ plan }: { plan: PricingPlanConfig }) {
       className={cn(
         "relative flex h-full w-full flex-col overflow-hidden rounded-2xl border backdrop-blur-xl transition-colors",
         isPopular &&
-          "border-primary/60 bg-card/50 shadow-[0_0_48px_rgba(59,130,246,0.22)] ring-1 ring-primary/30",
+          "border-primary/40 bg-card/50 shadow-[0_0_20px_rgba(59,130,246,0.20)] ring-primary/30",
         isExpert &&
           "border-chart-2/30 bg-gradient-to-b from-white/[0.03] to-transparent",
         !isPopular && !isExpert && "border-white/10 bg-white/[0.02]"
@@ -127,9 +127,9 @@ function PricingCard({ plan }: { plan: PricingPlanConfig }) {
         />
       )}
 
-      <div className="relative flex min-h-[220px] flex-col p-5">
-        <h3 className="text-lg font-semibold text-foreground">{plan.name}</h3>
-        <p className="mt-1 min-h-10 text-sm leading-snug text-muted-foreground">
+      <div className="relative flex min-h-[230px] flex-col p-5 pt-8 pb-5">
+        <h3 className="text-xl font-bold text-foreground">{plan.name}</h3>
+        <p className="mt-1 min-h-10 leading-snug text-muted-foreground">
           {plan.subtitle}
         </p>
         <div className="mt-4 flex flex-wrap items-baseline gap-x-1 gap-y-0.5">
@@ -147,7 +147,7 @@ function PricingCard({ plan }: { plan: PricingPlanConfig }) {
         <div className="mt-5">
           <Button
             className={cn(
-              "w-full",
+              "w-full text-base h-10",
               isPopular && "bg-primary text-primary-foreground hover:bg-primary/90",
               isExpert &&
                 "border border-chart-2/35 bg-chart-2/10 text-chart-2 hover:bg-chart-2/15",
@@ -163,7 +163,7 @@ function PricingCard({ plan }: { plan: PricingPlanConfig }) {
         </div>
       </div>
 
-      <ul className="relative flex flex-1 flex-col border-t border-white/[0.06] py-1">
+      <ul className="relative flex flex-1 flex-col border-t border-white/[0.06] py-1 pb-3">
         {(plan.includesPill || plan.featuresIntro) && (
           <FeatureTierIntro
             pill={plan.includesPill}
@@ -177,8 +177,8 @@ function PricingCard({ plan }: { plan: PricingPlanConfig }) {
       </ul>
 
       {plan.note && (
-        <p className="flex gap-2 border-t border-white/[0.06] px-4 py-3 text-[11px] leading-relaxed text-muted-foreground">
-          <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-chart-2/80" aria-hidden />
+        <p className="flex gap-2 border-t border-white/[0.06] px-4 py-3 text-sm leading-relaxed text-muted-foreground">
+          <Info className="mt-0.5 h-4.5 w-4.5 shrink-0 text-chart-2/80" aria-hidden />
           <span>{plan.note}</span>
         </p>
       )}
@@ -214,11 +214,11 @@ function PricingProviderNote() {
   return (
     <div className="mt-8 flex flex-col items-center gap-2 rounded-xl border border-white/[0.06] bg-white/[0.02] px-4 py-4 text-center sm:flex-row sm:justify-center sm:gap-3 sm:text-left">
       <Cloud className="mx-auto h-4 w-4 shrink-0 text-muted-foreground sm:mx-0" aria-hidden />
-      <p className="text-sm text-muted-foreground">
+      <p className="text-base text-muted-foreground">
         Some advanced features are available only for supported S3-compatible storage providers.{" "}
         <Link
           href="#provider-capabilities"
-          className="inline-flex items-center gap-1 font-medium text-primary hover:underline"
+          className="inline-flex items-center gap-1.5 text-base text-foreground/80 transition-colors hover:text-foreground"
         >
           See supported providers
           <ArrowRight className="h-3.5 w-3.5" />
@@ -233,8 +233,8 @@ function EnterpriseContactRow() {
     <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.02] p-5 md:p-6">
       <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
         <div>
-          <h3 className="font-semibold text-foreground">Enterprise & Partners</h3>
-          <p className="mt-1 text-sm text-muted-foreground">
+          <h3 className="text-lg font-semibold text-foreground">Enterprise & Partners</h3>
+          <p className="mt-1 text-base text-muted-foreground">
             For larger teams, vendors, and storage providers. SSO, white-label panels,
             custom integrations, and dedicated support.
           </p>
@@ -259,13 +259,13 @@ export function Pricing() {
     <section id="pricing" className="relative py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-border/50 bg-secondary/50 px-4 py-1.5 text-sm text-muted-foreground">
+          <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-border/50 bg-secondary/50 px-4 py-1.5 text-sm text-muted-foreground">
             Pricing
           </div>
           <h2 className="text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
             Choose your plan
           </h2>
-          <p className="mt-3 text-pretty text-muted-foreground md:text-base">
+          <p className="mt-3 text-pretty text-muted-foreground md:text-lg">
             From personal editing workflows to studio-scale media operations.
           </p>
         </div>

@@ -26,7 +26,7 @@ export function FeatureCards() {
     <section id="features" className="relative py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-border/50 bg-secondary/50 px-4 py-1.5 text-sm text-muted-foreground">
+          <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-border/70 bg-secondary/50 px-4 py-1.5 text-sm text-muted-foreground">
             Core Features
           </div>
           <h2 className="text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
@@ -47,16 +47,16 @@ export function FeatureCards() {
                     <feature.icon className="h-5 w-5 text-muted-foreground transition-transform duration-300 group-hover:scale-110 group-hover:text-primary" />
                   </div>
                   <div className="space-y-1">
-                    <h3 className="text-sm font-semibold text-foreground md:text-base">
+                    <h3 className="text-base font-semibold text-foreground md:text-lg">
                       {feature.outcome}
                     </h3>
-                    <p className="text-xs text-muted-foreground md:text-sm md:leading-relaxed">
+                    <p className="text-sm text-muted-foreground md:text-base md:leading-relaxed">
                       {feature.how}
                     </p>
                   </div>
                 </div>
 
-                <p className="text-xs font-medium text-primary/90">
+                <p className="text-sm font-medium text-primary/90">
                   {feature.proof}
                 </p>
               </div>
