@@ -99,6 +99,10 @@ export function Footer() {
               <Link href="https://www.instagram.com/sofileio" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
                 Instagram
               </Link>
+              {/* CookieYes attaches a click handler to any element with this class */}
+              <a href="#" className="cky-banner-element text-sm text-muted-foreground transition-colors hover:text-foreground">
+                Cookie settings
+              </a>
             </div>
           </div>
         </div>
