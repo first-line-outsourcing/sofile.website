@@ -23,7 +23,22 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="font-sans antialiased">
-        {/* Must load before GA4 so consent defaults are set first */}
+        {/* Step 1: GCM defaults — must be first so no Google tag fires before consent */}
+        <Script id="gcm-defaults" strategy="beforeInteractive">{`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('consent', 'default', {
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied',
+            analytics_storage: 'denied',
+            wait_for_update: 500
+          });
+          gtag('set', 'ads_data_redaction', true);
+          gtag('set', 'url_passthrough', true);
+        `}</Script>
+
+        {/* Step 2: CookieYes reads the defaults above and manages updates */}
         {COOKIEYES_ID && (
           <Script
             id="cookieyes"
