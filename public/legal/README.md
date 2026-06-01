@@ -1,8 +1,10 @@
-# Legal PDFs
+# Legal documents
 
-Place your files here:
+Legal pages are rendered as Next.js routes with site styling:
 
-- `privacy.pdf` → served at `/privacy`
-- `terms.pdf` → served at `/terms`
+- `/privacy` — Privacy Policy
+- `/terms` — Terms of Service
 
-Direct URLs also work: `/legal/privacy.pdf`, `/legal/terms.pdf`
+PDF copies remain available at `/legal/privacy.pdf` and `/legal/terms.pdf` for reference or download.
+
+Content lives in `components/legal/` and should be updated there when legal text changes.

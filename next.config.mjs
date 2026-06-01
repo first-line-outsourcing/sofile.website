@@ -6,10 +6,18 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  async rewrites() {
+  async redirects() {
     return [
-      { source: "/privacy", destination: "/legal/privacy.pdf" },
-      { source: "/terms", destination: "/legal/terms.pdf" },
+      {
+        source: "/privacy.html",
+        destination: "/privacy",
+        permanent: true,
+      },
+      {
+        source: "/terms.html",
+        destination: "/terms",
+        permanent: true,
+      },
     ]
   },
 }

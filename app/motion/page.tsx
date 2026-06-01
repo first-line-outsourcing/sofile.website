@@ -3,7 +3,15 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { ADOBE_EXCHANGE_URL } from "@/lib/plans"
+import { pageMetadata } from "@/lib/site-metadata"
 import { ArrowRight, Check, Share2, Users, Building2, Palette, Megaphone } from "lucide-react"
+
+export const metadata = pageMetadata({
+  title: "Master Your Motion Assets in the Cloud",
+  description:
+    "Organize motion files, manage versions, and keep After Effects projects in sync across your cloud storage with Sofile.",
+  path: "/motion",
+})
 
 export default function MotionPage() {
   return (
