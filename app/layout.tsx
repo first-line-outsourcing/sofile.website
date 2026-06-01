@@ -22,9 +22,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="font-sans antialiased">
-        {/* Step 1: GCM defaults — must be first so no Google tag fires before consent */}
-        <Script id="gcm-defaults" strategy="beforeInteractive">{`
+      <head>
+        {/*
+         * GCM defaults must be the very first script in <head> so no Google tag
+         * fires before consent is established. Using a native <script> tag here
+         * guarantees it is included in the initial HTML before any Next.js or
+         * CookieYes code runs.
+         */}
+        <script dangerouslySetInnerHTML={{ __html: `
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('consent', 'default', {
@@ -36,9 +41,10 @@ export default function RootLayout({
           });
           gtag('set', 'ads_data_redaction', true);
           gtag('set', 'url_passthrough', true);
-        `}</Script>
-
-        {/* Step 2: CookieYes reads the defaults above and manages updates */}
+        `}} />
+      </head>
+      <body className="font-sans antialiased">
+        {/* CookieYes reads the defaults above and updates consent on user choice */}
         {COOKIEYES_ID && (
           <Script
             id="cookieyes"
