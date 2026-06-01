@@ -78,31 +78,29 @@ export function PrivacyPolicyContent() {
         </LegalSubsection>
 
         <LegalSubsection title="2.3 Usage and Analytics Data">
-          <LegalParagraph>
-            We use Google Analytics 4 (GA4) to collect anonymized usage data, including:
-          </LegalParagraph>
-          <LegalList
-            items={[
-              "Pages and features visited",
-              "General geographic region (country-level)",
-              "Browser type and operating system",
-              "Session duration and navigation patterns",
-            ]}
-          />
-          <LegalParagraph>
-            GA4 is configured with IP anonymization enabled. We use this data solely to
-            understand how users interact with the Service and to improve it. We do not use this
-            data for advertising, profiling, or behavioral targeting of any kind.
-          </LegalParagraph>
-          <LegalParagraph>
-            GA4 uses cookies and similar technologies. For EU users, analytics cookies are only
-            set after you provide consent via our cookie consent banner. You may withdraw consent
-            at any time.
-          </LegalParagraph>
+          <LegalSubsection title="Website analytics (www.sofile.io)">
+            <LegalParagraph>
+              We use Google Analytics 4 (GA4) to collect anonymized usage data on our marketing
+              website, including pages visited, general geographic region (country-level), browser
+              type and operating system, and session duration. GA4 is configured with IP
+              anonymization enabled. Analytics cookies are only placed after explicit consent via
+              our cookie banner for EU users. We do not use this data for advertising, profiling,
+              or behavioral targeting.
+            </LegalParagraph>
+          </LegalSubsection>
+          <LegalSubsection title="Plugin analytics (Sofile Adobe plugin)">
+            <LegalParagraph>
+              We use Mixpanel to collect anonymized product usage events within the Sofile plugin
+              to understand how users interact with the product and where they encounter
+              difficulties. Events include feature interactions and navigation patterns. No file
+              content, storage credentials, or personally identifiable information is included in
+              these events. Mixpanel receives an anonymized user identifier, not your email or
+              name.
+            </LegalParagraph>
+          </LegalSubsection>
           <LegalParagraph>
             <strong className="text-foreground">Legal basis:</strong> Consent (Art. 6(1)(a) GDPR)
-            for EU users; Legitimate interests (Art. 6(1)(f) GDPR) for non-EU users where
-            analytics are permitted without consent.
+            for EU users; Legitimate interests (Art. 6(1)(f) GDPR) for non-EU users.
           </LegalParagraph>
         </LegalSubsection>
 
@@ -208,7 +206,18 @@ export function PrivacyPolicyContent() {
           </LegalParagraph>
         </LegalSubsection>
 
-        <LegalSubsection title="5.4 No Sale of Data">
+        <LegalSubsection title="5.4 Mixpanel">
+          <LegalParagraph>
+            Mixpanel Inc. processes anonymized product analytics events from the Sofile plugin on
+            our behalf. Mixpanel Privacy:{" "}
+            <LegalLink href="https://mixpanel.com/legal/privacy-policy">
+              mixpanel.com/legal/privacy-policy
+            </LegalLink>
+            .
+          </LegalParagraph>
+        </LegalSubsection>
+
+        <LegalSubsection title="5.5 No Sale of Data">
           <LegalParagraph>
             We do not sell, rent, or trade your personal data to any third party for commercial
             purposes.
