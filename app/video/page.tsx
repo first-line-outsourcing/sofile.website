@@ -40,7 +40,7 @@ export default function VideoPage() {
             </Button>
           </div>
 
-          <p className="mt-3 text-sm text-muted-foreground">
+          <p className="sofile-p-sm mt-3">
             Free plan includes 1 cloud connection. No credit card required.
           </p>
         </div>
@@ -76,7 +76,7 @@ export default function VideoPage() {
                 className="rounded-xl border border-border/50 bg-card/30 p-5"
               >
                 <h3 className="font-semibold text-foreground">{item.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
+                <p className="sofile-p mt-2">
                   {item.description}
                 </p>
               </div>
@@ -136,7 +136,7 @@ export default function VideoPage() {
                 <Download className="h-5 w-5 text-primary" />
               </div>
               <h3 className="text-lg font-semibold text-foreground">Smart Downloads</h3>
-              <p className="mt-2.5 text-sm text-muted-foreground leading-relaxed">
+              <p className="sofile-p mt-2.5">
                 Parallel downloads, automatic resume on interruption, and intelligent caching so you never download the same file twice.
               </p>
             </div>
@@ -146,7 +146,7 @@ export default function VideoPage() {
                 <Upload className="h-5 w-5 text-primary" />
               </div>
               <h3 className="text-lg font-semibold text-foreground">Fast Uploads</h3>
-              <p className="mt-2.5 text-sm text-muted-foreground leading-relaxed">
+              <p className="sofile-p mt-2.5">
                 Upload finished exports directly to your cloud storage. Multi-part uploads for large files with progress tracking.
               </p>
             </div>
@@ -225,7 +225,7 @@ export default function VideoPage() {
                   <item.icon className="h-5 w-5 text-primary" />
                 </div>
                 <h3 className="text-lg font-semibold text-foreground">{item.title}</h3>
-                <p className="mt-2.5 text-sm text-muted-foreground leading-relaxed">
+                <p className="sofile-p mt-2.5">
                   {item.description}
                 </p>
               </div>
@@ -252,7 +252,7 @@ export default function VideoPage() {
                 </Link>
               </Button>
             </div>
-            <p className="mt-3 text-sm text-muted-foreground">
+            <p className="sofile-p-sm mt-3">
               Free plan includes 1 cloud connection. No credit card required.
             </p>
           </div>

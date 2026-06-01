@@ -68,7 +68,7 @@ export function HeroSection() {
           {/* Paragraph */}
           <p
             className={`
-              mt-5 text-lg text-muted-foreground
+              mt-5 text-xl text-foreground/70
               transition-all duration-1200 delay-200
               ${loaded ? "opacity-100 blur-0 translate-y-0" : "opacity-0 blur-2xl translate-y-6"}
             `}
@@ -93,7 +93,7 @@ export function HeroSection() {
                 `}
               >
                 <Check className="h-4 w-4 text-primary" />
-                <span className="text-sm text-foreground/80">{item}</span>
+                <span className="text-base text-muted-foreground">{item}</span>
               </li>
             ))}
           </ul>
@@ -126,7 +126,7 @@ export function HeroSection() {
 
           <p
             className={`
-              mt-3 text-[12px] text-muted-foreground
+              mt-3 text-sm text-muted-foreground
               transition-all duration-700 delay-[850ms]
               ${loaded ? "opacity-100" : "opacity-0"}
             `}

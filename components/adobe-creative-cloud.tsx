@@ -36,16 +36,16 @@ const supportedApps = [
 function SectionHeader() {
   return (
     <header className="mx-auto max-w-3xl text-center">
-      <p className="mb-3 inline-flex items-center rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary/90">
+      <p className="mb-8 inline-flex items-center rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary/90">
         Adobe Creative Cloud
       </p>
-      <h2
+      <h3
         id="adobe-creative-cloud-heading"
         className="text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl"
       >
         Built for Adobe creative workflows
-      </h2>
-      <p className="mt-3 text-sm leading-relaxed text-muted-foreground md:text-base">
+      </h3>
+      <p className="mt-3 text-base leading-relaxed text-muted-foreground md:text-lg">
         Sofile runs inside Adobe apps, so your team can browse, search, preview,
         import, and share cloud assets without leaving the creative workflow.
       </p>
@@ -56,15 +56,15 @@ function SectionHeader() {
 function TrustCard() {
   return (
     <article className="sofile-gradient-border-card flex h-full flex-col p-6 md:p-7">
-      <h3 className="text-base font-semibold text-foreground md:text-lg">
+      <h3 className="text-lg font-semibold text-foreground md:text-xl">
         Designed for Adobe Creative Cloud workflows
       </h3>
-      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+      <p className="mt-2 text-base leading-relaxed text-muted-foreground">
         Built for editors, designers, and production teams working across video,
         audio, design, and publishing.
       </p>
 
-      <div className="mt-5 space-y-2.5" role="list" aria-label="Adobe partnership badges">
+      <div className="mt-7 space-y-2.5" role="list" aria-label="Adobe partnership badges">
         {adobeBadges.map((badge) => (
           <div
             key={badge.alt}
@@ -82,11 +82,11 @@ function TrustCard() {
         ))}
       </div>
 
-      <ul className="mt-5 space-y-2 pt-5">
+      <ul className="mt-2 space-y-2 pt-5">
         {valueBullets.map((item) => (
-          <li key={item} className="flex items-start gap-2.5 text-sm text-foreground/90">
+          <li key={item} className="flex items-start gap-2.5 text-base text-foreground/75">
             <Check
-              className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary"
+              className="mt-1.5 h-3.5 w-3.5 shrink-0 text-primary"
               aria-hidden
             />
             <span>{item}</span>
@@ -102,7 +102,7 @@ function SupportedAppsCard() {
     <article className="sofile-gradient-border-card sofile-gradient-border-card--no-right relative flex h-full flex-col overflow-visible">
       {/* Background — Adobe app icons, right side */}
       <div
-        className="pointer-events-none absolute -right-16 -top-16 bottom-0 z-[2] w-[66%] max-w-[460px]"
+        className="pointer-events-none absolute -right-16 -top-16 bottom-10 z-[2] w-[66%] max-w-[460px]"
         aria-hidden
       >
         <Image
@@ -115,16 +115,16 @@ function SupportedAppsCard() {
       </div>
 
       <div className="relative z-[3] flex flex-col p-6 md:p-7 md:pr-[46%] lg:pr-[50%]">
-        <h3 className="text-base font-semibold text-foreground md:text-lg">
+        <h3 className="text-lg font-semibold text-foreground md:text-xl">
           Supported Adobe apps
         </h3>
-        <p className="mt-2 max-w-sm text-sm leading-relaxed text-muted-foreground">
+        <p className="mt-2 max-w-sm text-base leading-relaxed text-muted-foreground">
           Use Sofile across the Adobe tools your team already works in.
         </p>
 
-        <ul className="mt-5 flex max-w-sm flex-col gap-y-3">
+        <ul className="mt-7 flex max-w-sm flex-col gap-y-3">
           {supportedApps.map((app) => (
-            <li key={app} className="flex items-center gap-2.5 text-sm text-foreground/90">
+            <li key={app} className="flex items-center gap-2.5 text-base font-semibold text-foreground/75">
               <span className="sofile-glass-check-circle">
                 <Check className="h-3.5 w-3.5 text-primary/90" aria-hidden />
               </span>
@@ -133,7 +133,7 @@ function SupportedAppsCard() {
           ))}
         </ul>
 
-        <p className="mt-5 max-w-sm pt-4 text-[11px] leading-relaxed text-muted-foreground sm:max-w-none">
+        <p className="mt-5 max-w-sm pt-4 text-sm leading-relaxed text-muted-foreground sm:max-w-none">
           Feature availability may vary by host application.
         </p>
       </div>

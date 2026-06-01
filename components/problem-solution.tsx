@@ -99,13 +99,13 @@ export function ProblemSolution() {
     `}>
       <div className="mx-auto max-w-7xl px-6">
         <div className="mx-auto mt-12 max-w-3xl text-center md:mt-16">
-          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-border/50 bg-secondary/50 px-4 py-1.5 text-sm text-muted-foreground">
+          <div className="mb-8 inline-flex items-center rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary shadow-[0_0_20px_rgba(59,130,246,0.15)]">
             Built for editors
           </div>
           <h2 className="text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
             Built for editors, not storage admins.
           </h2>
-          <p className="mt-3 text-pretty text-muted-foreground md:text-base">
+          <p className="mt-3 text-pretty text-muted-foreground md:text-lg">
             Cloud storage consoles are made for infrastructure. <br/>Sofile turns the same buckets into a visual media workspace inside Adobe.
           </p>
         </div>
@@ -341,10 +341,10 @@ export function ProblemSolution() {
         <div className="mx-auto mt-12 max-w-3xl sm:max-w-0.5xl md:mt-16 md:max-w-xl lg:max-w-3xl">
           <div className="grid gap-4 md:grid-cols-2">
           <article className="rounded-2xl border border-white/[0.08] bg-white/[0.02] p-6 backdrop-blur-xl">
-            <h3 className="text-lg font-semibold text-foreground">Cloud Console</h3>
+            <h3 className="text-xl font-semibold text-foreground">Cloud Console</h3>
             <ul className="mt-5 space-y-3">
               {cloudConsoleBullets.map((item) => (
-                <li key={item} className="flex gap-3 text-sm leading-6 text-muted-foreground">
+                <li key={item} className="flex gap-3 text-base leading-6 text-muted-foreground">
                   <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-orange-400/70" />
                   <span>{item}</span>
                 </li>
@@ -353,10 +353,10 @@ export function ProblemSolution() {
           </article>
 
           <article className="rounded-2xl border border-primary/25 bg-gradient-to-b from-white/[0.05] to-transparent p-6 backdrop-blur-xl">
-            <h3 className="text-lg font-semibold text-foreground">Sofile</h3>
+            <h3 className="text-xl font-semibold text-foreground">Sofile</h3>
             <ul className="mt-5 space-y-3">
               {sofileBullets.map((item) => (
-                <li key={item} className="flex gap-3 text-sm leading-6 text-foreground/85">
+                <li key={item} className="flex gap-3 text-base leading-6 text-foreground/75">
                   <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
                   <span>{item}</span>
                 </li>
@@ -368,7 +368,7 @@ export function ProblemSolution() {
           <div className="mt-8 text-center">
             <Link
               href="#how-it-works"
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-primary transition-colors hover:text-primary/80"
+              className="inline-flex items-center gap-1.5 text-base text-foreground/50 transition-colors hover:text-foreground/60"
             >
               See how Sofile works
               <ArrowRight className="h-4 w-4" />

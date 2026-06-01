@@ -13,7 +13,7 @@ const storageProviders: StorageProvider[] = [
   { name: "Google Drive", logo: { src: "/images/icons/icon_googledrive.svg", alt: "Google Drive" } },
   { name: "IBM COS", logo: { src: "/images/icons/icon_ibmcos.svg", alt: "IBM COS" } },
   {
-    name: "Google Cloud Storage",
+    name: "GCS",
     logo: { src: "/images/icons/icon_gcs.svg", alt: "Google Cloud Storage" },
   },
   { name: "Amazon S3", logo: { src: "/images/icons/icon_awss3.svg", alt: "Amazon S3" } },
@@ -29,11 +29,11 @@ function ProviderTile({ provider }: { provider: StorageProvider }) {
       <Image
         src={provider.logo.src}
         alt={provider.logo.alt}
-        width={32}
-        height={32}
-        className="h-8 w-8 shrink-0 object-contain"
+        width={36}
+        height={36}
+        className="h-10 w-10 shrink-0 object-contain"
       />
-      <span className="whitespace-nowrap text-base font-semibold text-foreground/95">
+      <span className="whitespace-nowrap text-xl font-semibold text-foreground/95">
         {provider.name}
       </span>
     </div>
@@ -65,7 +65,7 @@ export function CloudStorageProvidersSection() {
           />
 
           <header className="relative mx-auto max-w-2xl text-center">
-            <p className="mb-3 inline-flex items-center rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary shadow-[0_0_20px_rgba(59,130,246,0.15)]">
+            <p className="mb-8 inline-flex items-center rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary shadow-[0_0_20px_rgba(59,130,246,0.15)]">
               Storages
             </p>
             <h2
@@ -74,7 +74,7 @@ export function CloudStorageProvidersSection() {
             >
               Works with your cloud storage
             </h2>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground md:text-base">
+            <p className="mt-3 text-base leading-relaxed text-muted-foreground md:text-lg">
               Sofile connects to leading cloud storage providers, so you can browse, manage, and share assets from the storage provider that fits your workflow.
             </p>
           </header>
@@ -92,8 +92,8 @@ export function CloudStorageProvidersSection() {
             </ul>
           </div>
 
-          <p className="relative mt-8 flex items-center justify-center gap-2 text-center text-xs text-muted-foreground">
-            <Info className="h-3.5 w-3.5 shrink-0 text-muted-foreground/70" aria-hidden />
+          <p className="relative mt-8 flex items-center justify-center gap-2 text-center text-sm text-muted-foreground">
+            <Info className="h-4 w-4 shrink-0 text-muted-foreground/70" aria-hidden />
             <span>Provider capabilities vary by API and storage model.</span>
           </p>
         </div>

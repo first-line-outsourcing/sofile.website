@@ -43,7 +43,7 @@ export default function MotionPage() {
             </Button>
           </div>
 
-          <p className="mt-3 text-sm text-muted-foreground">
+          <p className="sofile-p-sm mt-3">
             Free plan includes 1 cloud connection. No credit card required.
           </p>
         </div>
@@ -79,7 +79,7 @@ export default function MotionPage() {
                 className="rounded-xl border border-border/50 bg-card/30 p-5"
               >
                 <h3 className="font-semibold text-foreground">{item.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
+                <p className="sofile-p mt-2">
                   {item.description}
                 </p>
               </div>
@@ -228,7 +228,7 @@ export default function MotionPage() {
                   <item.icon className="h-5 w-5 text-primary" />
                 </div>
                 <h3 className="text-lg font-semibold text-foreground">{item.title}</h3>
-                <p className="mt-2.5 text-sm text-muted-foreground leading-relaxed">
+                <p className="sofile-p mt-2.5">
                   {item.description}
                 </p>
               </div>
@@ -252,7 +252,7 @@ export default function MotionPage() {
                 </Link>
               </Button>
             </div>
-            <p className="mt-3 text-sm text-muted-foreground">
+            <p className="sofile-p-sm mt-3">
               1 cloud connection, no credit card required.
             </p>
           </div>

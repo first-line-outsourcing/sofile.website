@@ -33,10 +33,10 @@ export function HowItWorks() {
     <section id="how-it-works" className="relative py-16 md:py-20">
       <div className="mx-auto max-w-7xl px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
+          <h2 className="text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
             How it works
           </h2>
-          <p className="mt-2 text-sm text-muted-foreground md:text-base">
+          <p className="mt-2 text-base text-muted-foreground md:text-lg">
             From cloud to timeline in seconds
           </p>
         </div>
@@ -68,8 +68,8 @@ export function HowItWorks() {
                   </span>
                 </div>
 
-                <h3 className="sofile-card-title text-center">{step.title}</h3>
-                <p className="sofile-card-body mt-2 text-center">
+                <h3 className="sofile-card-title text-base font-bold text-foreground md:text-lg text-center">{step.title}</h3>
+                <p className="sofile-card-body mt-2 text-muted-foreground text-center">
                   {step.description}
                 </p>
                 <p className="mt-2 text-center text-sm font-medium text-primary/90 md:text-base">
@@ -107,7 +107,7 @@ export function HowItWorks() {
           />
         </motion.div>
 
-        <p className="sofile-caption mt-6">
+        <p className="sofile-caption mt-6 text-muted-foreground">
           Works with S3, Backblaze, Dropbox — and more
         </p>
       </div>

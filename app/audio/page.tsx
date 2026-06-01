@@ -43,7 +43,7 @@ export default function AudioPage() {
             </Button>
           </div>
 
-          <p className="mt-3 text-sm text-muted-foreground">
+          <p className="sofile-p-sm mt-3">
             Free plan includes 1 cloud connection. No credit card required.
           </p>
         </div>
@@ -79,7 +79,7 @@ export default function AudioPage() {
                 className="rounded-xl border border-border/50 bg-card/30 p-5"
               >
                 <h3 className="font-semibold text-foreground">{item.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
+                <p className="sofile-p mt-2">
                   {item.description}
                 </p>
               </div>
@@ -142,7 +142,7 @@ export default function AudioPage() {
                 <Download className="h-5 w-5 text-primary" />
               </div>
               <h3 className="text-lg font-semibold text-foreground">Resumable Transfers</h3>
-              <p className="mt-2.5 text-sm text-muted-foreground leading-relaxed">
+              <p className="sofile-p mt-2.5">
                 Downloads resume automatically after interruptions. Large audio libraries sync reliably without starting over.
               </p>
             </div>
@@ -152,7 +152,7 @@ export default function AudioPage() {
                 <AudioWaveform className="h-5 w-5 text-primary" />
               </div>
               <h3 className="text-lg font-semibold text-foreground">Background Sync</h3>
-              <p className="mt-2.5 text-sm text-muted-foreground leading-relaxed">
+              <p className="sofile-p mt-2.5">
                 Files sync in the background while you work. Your audio archive stays up to date without interrupting your session.
               </p>
             </div>
@@ -253,7 +253,7 @@ export default function AudioPage() {
                 </Link>
               </Button>
             </div>
-            <p className="mt-3 text-sm text-muted-foreground">
+            <p className="sofile-p-sm mt-3">
               1 cloud connection, no credit card required.
             </p>
           </div>
