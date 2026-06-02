@@ -32,7 +32,7 @@ export const providerColumns: {
   {
     id: "s3",
     title: "S3-compatible",
-    subtext: "AWS S3, Backblaze B2, IBM COS",
+    subtext: "AWS S3, Backblaze B2, IBM\u00A0COS",
   },
   { id: "gcs", title: "GCS", subtext: "Google Cloud Storage" },
   { id: "dropbox", title: "Dropbox" },
@@ -125,5 +125,5 @@ export const capabilityStatusLabels: Record<CapabilityStatus, string> = {
   providerApi: "Provider API",
   sofileGenerated: "Sofile-generated",
   native: "Native",
-  conditional: "Available where provider supports it",
+  conditional: "Provider-dependent",
 }
