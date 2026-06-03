@@ -102,7 +102,7 @@ function SupportedAppsCard() {
     <article className="sofile-gradient-border-card sofile-gradient-border-card--no-right relative flex h-full flex-col overflow-visible">
       {/* Background — Adobe app icons, right side */}
       <div
-        className="pointer-events-none absolute -right-16 -top-16 bottom-10 z-[2] w-[66%] max-w-[460px]"
+        className="pointer-events-none absolute -right-10 top-13 bottom-3 z-[2] w-[66%] max-w-[460px] lg:-right-16 md:-top-16 md:bottom-10"
         aria-hidden
       >
         <Image
@@ -110,7 +110,7 @@ function SupportedAppsCard() {
           alt=""
           fill
           sizes="(max-width: 1024px) 55vw, 440px"
-          className="object-contain object-right object-bottom scale-[1.08] drop-shadow-[0_0_34px_rgba(59,130,246,0.16)]"
+          className="object-contain object-right object-bottom scale-[0.9] drop-shadow-[0_0_34px_rgba(59,130,246,0.16)] md:scale-[1.08]"
         />
       </div>
 

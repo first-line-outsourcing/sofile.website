@@ -77,6 +77,26 @@ function CapabilityStatusDisplay({ status }: { status: CapabilityStatus }) {
   )
 }
 
+function CapabilityMobileStatusDisplay({ status }: { status: CapabilityStatus }) {
+  const label = capabilityStatusLabels[status]
+
+  if (status === "notAvailable" || status === "available") {
+    return (
+      <div className="flex items-center justify-end">
+        <StatusIcon status={status} />
+        <span className="sr-only">{label}</span>
+      </div>
+    )
+  }
+
+  return (
+    <div className="flex items-center justify-end gap-2">
+      <span className="text-sm leading-relaxed text-foreground/85">{label}</span>
+      <StatusIcon status={status} />
+    </div>
+  )
+}
+
 function CapabilityCell({ status }: { status: CapabilityStatus }) {
   return (
     <div className="flex min-h-[3.75rem] items-center justify-center px-3 py-4 sm:px-4">
@@ -145,12 +165,12 @@ function CapabilityMobileCard({
   return (
     <article className="rounded-xl border border-white/10 bg-white/[0.02] p-4">
       <div className="flex items-start gap-3">
-        <span className="sofile-glass-check-circle mt-0.5">
-          <Icon className="h-3.5 w-3.5 text-primary/90" aria-hidden />
+        <span className="sofile-glass-check-circle mt-0.5 pt-0.5 md:pt-0">
+          <Icon className="h-4.5 w-4.5 text-primary/90 md:h-3.5 md:w-3.5" aria-hidden />
         </span>
         <div>
-          <h3 className="text-sm font-semibold text-foreground">{name}</h3>
-          <p className="mt-1 text-xs text-muted-foreground">{description}</p>
+          <h3 className="text-lg font-semibold text-foreground md:text-sm">{name}</h3>
+          <p className="mt-1 text-sm text-muted-foreground md:text-xs">{description}</p>
         </div>
       </div>
       <ul className="mt-4 space-y-3">
@@ -159,9 +179,9 @@ function CapabilityMobileCard({
             key={column}
             className="flex items-center justify-between gap-3 border-t border-white/[0.06] pt-3 first:border-t-0 first:pt-0"
           >
-            <span className="text-xs text-muted-foreground">{column}</span>
-            <div className="shrink-0">
-              <CapabilityStatusDisplay status={status} />
+            <span className="text-sm text-muted-foreground md:text-xs">{column}</span>
+            <div className="min-w-[12rem] shrink-0 text-right">
+              <CapabilityMobileStatusDisplay status={status} />
             </div>
           </li>
         ))}

@@ -270,7 +270,7 @@ export function Pricing() {
           </p>
         </div>
 
-        <div className="mt-10 grid items-start gap-4 overflow-visible pt-6 md:grid-cols-2 lg:grid-cols-3 lg:items-stretch lg:gap-6">
+        <div className="mt-10 grid items-start gap-7 overflow-visible pt-6 md:grid-cols-2 lg:grid-cols-3 lg:items-stretch lg:gap-6">
           {pricingPlans.map((plan) => (
             <PricingCardSlot key={plan.planId} plan={plan} />
           ))}

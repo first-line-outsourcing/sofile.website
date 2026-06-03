@@ -24,7 +24,7 @@ export function HeroSection() {
   return (
     <section
       className={`
-        relative overflow-hidden pt-28 pb-16 md:pb-100
+        relative overflow-hidden pt-28 pb-30 md:pb-30 lg:pb-80
         transition-all ease-out
         ${loaded
           ? "opacity-100 translate-y-0 md:pt-50"
@@ -37,7 +37,7 @@ export function HeroSection() {
       </div>
 
       <div className="relative mx-auto max-w-7xl px-6">
-        <div className="relative z-10 max-w-xl text-center lg:text-left">
+        <div className="relative z-10 max-w-xl text-center md:text-left">
           
           {/* Badge */}
           <div
@@ -140,7 +140,7 @@ export function HeroSection() {
       <div
         className="
           pointer-events-none absolute inset-y-0 right-[-15vw] top-[15vh]
-          hidden lg:flex items-center
+          hidden sm:flex items-center
           transition-all duration-1000 delay-300"
       >
         <Image
@@ -151,7 +151,7 @@ export function HeroSection() {
           className={`
             absolute right-5 w-[75vw] max-w-none drop-shadow-2xl duration-2000 transition-all
             ${loaded
-              ? "opacity-100 blur-0 translate-x-0 translate-y-0"
+              ? "opacity-100 blur-0 translate-x-20 translate-y-20 md:translate-y-10 xl:translate-x-0"
               : "opacity-0 blur-2xl translate-x-10 -translate-y-150"}
           `}
           priority
@@ -162,10 +162,10 @@ export function HeroSection() {
           width={1600}
           height={1000}
           className={`
-            absolute right-40 w-[75vw] scale-70 max-w-none drop-shadow-2xl
+            absolute right-30 w-[75vw] scale-70 max-w-none drop-shadow-2xl
             transition-all duration-2000 delay-[350ms]
             ${loaded
-              ? "opacity-100 blur-0 translate-y-10"
+              ? "opacity-100 blur-0 translate-x-35 translate-y-20 md:translate-x-30 md:translate-y-5 xl:translate-x-0"
               : "opacity-0 blur-2xl -translate-y-150"}
           `}
           priority

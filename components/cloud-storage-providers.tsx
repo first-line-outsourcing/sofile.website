@@ -44,7 +44,7 @@ export function CloudStorageProvidersSection() {
   return (
     <section
       id="cloud-storage-providers"
-      className="relative overflow-hidden py-14 md:py-20"
+      className="relative overflow-hidden pt-14 pb-10 lg:py-20"
       aria-labelledby="cloud-storage-providers-heading"
     >
       <div

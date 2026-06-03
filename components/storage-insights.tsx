@@ -81,14 +81,23 @@ export function StorageInsights() {
           </p>
         </div>
 
-        <Image
+        <div className="relative">
+          <Image
             src="/images/storage-insights.png"
             alt="Cloud providers flow into editing workflow"
             width={976}
             height={588}
-            className="h-auto w-full object-cover"
+            sizes="(max-width: 768px) 100vw, 976px"
+            className="h-[320px] w-full object-cover object-center md:h-auto md:object-contain"
             priority={false}
           />
+
+          {/* Mobile-only edge vignette for readability */}
+          <div className="pointer-events-none absolute inset-0 md:hidden" aria-hidden>
+            <div className="absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-background to-transparent" />
+            <div className="absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-background to-transparent" />
+          </div>
+        </div>
 
           <p className="mt-3 text-pretty text-muted-foreground md:text-base text-center">
             Example: Storage Class Optimization for Amazon S3

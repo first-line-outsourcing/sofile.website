@@ -50,7 +50,7 @@ export function HowItWorks() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.35, delay: index * 0.12 }}
-                className={`group relative rounded-2xl p-5 px-20 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(59,130,246,0.12)] ${
+                className={`group relative rounded-2xl p-5 px-20 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(59,130,246,0.12)] md:px-5 xl:px-20 ${
                   step.featured
                     ? ""
                     : ""
